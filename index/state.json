@@ -10,68 +10,68 @@
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "cadcraft": {
-    "prs_updated": "2026-12-19T14:52:42Z",
-    "issues_updated": "2026-12-19T13:28:15Z",
+    "prs_updated": "2026-12-19T19:01:02Z",
+    "issues_updated": "2026-12-19T18:56:21Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "craft-launcher": {
-    "prs_updated": "2026-12-19T14:56:57Z",
-    "issues_updated": "2026-12-19T14:48:17Z",
+    "prs_updated": "2026-12-19T19:07:23Z",
+    "issues_updated": "2026-12-19T15:32:44Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "deckcraft": {
-    "prs_updated": "2026-12-19T14:55:39Z",
-    "issues_updated": "2026-12-19T14:50:13Z",
+    "prs_updated": "2026-12-19T19:06:56Z",
+    "issues_updated": "2026-12-19T17:57:24Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "designcraft": {
-    "prs_updated": "2026-12-19T14:58:38Z",
-    "issues_updated": "2026-12-19T13:34:10Z",
+    "prs_updated": "2026-12-19T19:07:55Z",
+    "issues_updated": "2026-12-19T19:01:22Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "effectcraft": {
-    "prs_updated": "2026-12-19T14:58:17Z",
-    "issues_updated": "2026-12-19T12:57:07Z",
+    "prs_updated": "2026-12-19T18:41:54Z",
+    "issues_updated": "2026-12-19T18:39:52Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "filmcraft": {
-    "prs_updated": "2026-12-19T14:59:42Z",
-    "issues_updated": "2026-12-19T13:33:27Z",
+    "prs_updated": "2026-12-19T18:42:55Z",
+    "issues_updated": "2026-12-19T17:12:13Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "gridcraft": {
-    "prs_updated": "2026-12-19T14:58:34Z",
-    "issues_updated": "2026-12-19T13:44:01Z",
+    "prs_updated": "2026-12-19T19:08:41Z",
+    "issues_updated": "2026-12-19T16:43:20Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "lightcraft": {
-    "prs_updated": "2026-12-19T15:03:36Z",
-    "issues_updated": "2026-12-19T14:52:27Z",
+    "prs_updated": "2026-12-19T19:07:08Z",
+    "issues_updated": "2026-12-19T19:06:11Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "pdfcraft": {
-    "prs_updated": "2026-12-19T15:03:27Z",
-    "issues_updated": "2026-12-19T15:03:01Z",
+    "prs_updated": "2026-12-19T19:08:33Z",
+    "issues_updated": "2026-12-19T18:40:33Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "photocraft": {
-    "prs_updated": "2026-12-19T15:03:22Z",
-    "issues_updated": "2026-12-19T15:01:55Z",
+    "prs_updated": "2026-12-19T19:08:52Z",
+    "issues_updated": "2026-12-19T19:01:50Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "soundcraft": {
-    "prs_updated": "2026-12-19T14:52:43Z",
-    "issues_updated": "2026-12-19T12:41:36Z",
+    "prs_updated": "2026-12-19T19:09:15Z",
+    "issues_updated": "2026-12-19T19:06:31Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "vectorcraft": {
-    "prs_updated": "2026-12-19T15:05:08Z",
-    "issues_updated": "2026-12-19T15:00:34Z",
+    "prs_updated": "2026-12-19T19:07:56Z",
+    "issues_updated": "2026-12-19T18:51:35Z",
     "full_sync": "2026-12-13T16:39:30Z"
   },
   "wordcraft": {
-    "prs_updated": "2026-12-19T15:02:42Z",
-    "issues_updated": "2026-12-19T14:51:17Z",
+    "prs_updated": "2026-12-19T19:06:42Z",
+    "issues_updated": "2026-12-19T15:32:41Z",
     "full_sync": "2026-12-13T16:39:30Z"
   }
 }
