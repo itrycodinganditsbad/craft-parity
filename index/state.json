@@ -1,77 +1,77 @@
 {
   "artcraft": {
-    "prs_updated": "2026-12-27T03:06:14Z",
-    "issues_updated": "2026-12-27T05:41:18Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T06:12:05Z",
+    "issues_updated": "2026-12-27T06:38:41Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "artcraftx": {
     "prs_updated": "2026-12-16T13:05:48Z",
     "issues_updated": "2026-10-30T14:28:54Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "cadcraft": {
-    "prs_updated": "2026-12-27T05:55:18Z",
-    "issues_updated": "2026-12-27T05:40:46Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T09:25:05Z",
+    "issues_updated": "2026-12-27T07:24:25Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "craft-launcher": {
-    "prs_updated": "2026-12-27T04:23:30Z",
-    "issues_updated": "2026-12-27T04:47:20Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T10:37:16Z",
+    "issues_updated": "2026-12-27T10:33:52Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "deckcraft": {
-    "prs_updated": "2026-12-27T05:54:17Z",
-    "issues_updated": "2026-12-27T04:44:59Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T09:22:30Z",
+    "issues_updated": "2026-12-27T07:17:14Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "designcraft": {
-    "prs_updated": "2026-12-27T05:36:25Z",
+    "prs_updated": "2026-12-27T09:29:14Z",
     "issues_updated": "2026-12-27T04:28:19Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "effectcraft": {
-    "prs_updated": "2026-12-27T05:30:24Z",
-    "issues_updated": "2026-12-27T05:20:17Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T08:34:21Z",
+    "issues_updated": "2026-12-27T09:27:01Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "filmcraft": {
-    "prs_updated": "2026-12-27T05:23:09Z",
-    "issues_updated": "2026-12-27T05:20:07Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T09:32:51Z",
+    "issues_updated": "2026-12-27T09:28:36Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "gridcraft": {
-    "prs_updated": "2026-12-27T05:43:17Z",
-    "issues_updated": "2026-12-27T02:11:26Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T08:54:31Z",
+    "issues_updated": "2026-12-27T09:03:42Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "lightcraft": {
-    "prs_updated": "2026-12-27T05:53:02Z",
-    "issues_updated": "2026-12-27T05:55:06Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T09:41:47Z",
+    "issues_updated": "2026-12-27T09:40:44Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "pdfcraft": {
-    "prs_updated": "2026-12-27T05:52:57Z",
-    "issues_updated": "2026-12-27T04:41:50Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T09:45:37Z",
+    "issues_updated": "2026-12-27T09:23:03Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "photocraft": {
-    "prs_updated": "2026-12-27T05:55:58Z",
-    "issues_updated": "2026-12-27T05:43:15Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T09:54:28Z",
+    "issues_updated": "2026-12-27T10:08:34Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "soundcraft": {
-    "prs_updated": "2026-12-27T05:55:01Z",
-    "issues_updated": "2026-12-27T05:37:52Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T10:11:02Z",
+    "issues_updated": "2026-12-27T09:51:14Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "vectorcraft": {
-    "prs_updated": "2026-12-27T05:53:21Z",
-    "issues_updated": "2026-12-27T05:27:38Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T10:13:20Z",
+    "issues_updated": "2026-12-27T10:04:03Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   },
   "wordcraft": {
-    "prs_updated": "2026-12-27T05:55:20Z",
-    "issues_updated": "2026-12-27T05:20:03Z",
-    "full_sync": "2026-12-20T08:44:15Z"
+    "prs_updated": "2026-12-27T10:28:38Z",
+    "issues_updated": "2026-12-27T10:32:06Z",
+    "full_sync": "2026-12-27T09:25:22Z"
   }
 }
